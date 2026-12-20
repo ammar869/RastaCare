@@ -1,0 +1,23 @@
+{
+  "byte_count": 1155135,
+  "created_at_unix_ms": 1796783264318,
+  "id": "ig_0ae61488a2bf48e5016b18bc6b2d0487d09f852acac3d5b7b5",
+  "image_path": "D:\\Collage Work\\Road system\\.jcode\\generated-images\\1796783264318-ig_0ae61488a2bf48e5016b18bc6b2d0487d09f852acac3d5b7b5.png",
+  "native_tool": "image_generation",
+  "output_format": "png",
+  "provider": "openai",
+  "response_item": {
+    "action": "generate",
+    "background": "opaque",
+    "id": "ig_0ae61488a2bf48e5016b18bc6b2d0487d09f852acac3d5b7b5",
+    "output_format": "png",
+    "quality": "low",
+    "revised_prompt": "Generate a 16:9 widescreen presentation slide backdrop. Minimalist bright background in soft warm ivory (#F8F7F4). A delicate, translucent flowing wave ribbon in soft sage-emerald and warm sunlit gold runs only along the far right edge and bottom edge, subtly layered with gentle daylight glow and refined airy gradients. Keep the left and center ultra-clean, uncluttered, bright ivory negative space for slide content, covering at least 80 percent of the composition. Modern daylight architectural aesthetic, sophisticated understated design, very soft shadows, luminous and serene. No text, no typography, no icons, no logos, no objects, no borders. Landscape 16:9 aspect ratio.",
+    "size": "1672x941",
+    "status": "completed",
+    "type": "image_generation_call"
+  },
+  "revised_prompt": "Generate a 16:9 widescreen presentation slide backdrop. Minimalist bright background in soft warm ivory (#F8F7F4). A delicate, translucent flowing wave ribbon in soft sage-emerald and warm sunlit gold runs only along the far right edge and bottom edge, subtly layered with gentle daylight glow and refined airy gradients. Keep the left and center ultra-clean, uncluttered, bright ivory negative space for slide content, covering at least 80 percent of the composition. Modern daylight architectural aesthetic, sophisticated understated design, very soft shadows, luminous and serene. No text, no typography, no icons, no logos, no objects, no borders. Landscape 16:9 aspect ratio.",
+  "schema_version": 1,
+  "status": "completed"
+}

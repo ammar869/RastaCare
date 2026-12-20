@@ -1,0 +1,23 @@
+{
+  "byte_count": 2420858,
+  "created_at_unix_ms": 1796758875878,
+  "id": "ig_0c8bae64068f62f1016b185d11a83487d0aaa9bf6120bdf9fe",
+  "image_path": "D:\\Collage Work\\Road system\\.jcode\\generated-images\\1796758875878-ig_0c8bae64068f62f1016b185d11a83487d0aaa9bf6120bdf9fe.png",
+  "native_tool": "image_generation",
+  "output_format": "png",
+  "provider": "openai",
+  "response_item": {
+    "action": "generate",
+    "background": "opaque",
+    "id": "ig_0c8bae64068f62f1016b185d11a83487d0aaa9bf6120bdf9fe",
+    "output_format": "png",
+    "quality": "medium",
+    "revised_prompt": "Generate a 16:9 landscape image, a premium tactile 3D isometric civic-engineering triage and dispatch visualization against a seamless dark charcoal-slate studio backdrop, exact base color #161A17. Absolutely no text, letters, words, numerals, logos, symbols resembling writing, labels, or watermarks anywhere. Composition: left third contains three separate floating, thick extruded asphalt road cross-section tiles arranged vertically at ascending heights, each exposing realistic aggregate and earth strata along its cut sides. Top tile: severe collapsed road edge, fractured asphalt and displaced chunks, a luminous red priority beacon. Middle tile: arterial road with a prominent pothole and luminous orange-amber beacon. Bottom tile: minor thin surface crack with a green-amber priority beacon. Maintain clear separation between the three tiles. Center third: clean elegantly glowing amber optical routing lines extend from all three tiles, converge into a faceted geometric hexagonal prism routing node, and flow toward the right. Right third: one large road-repair worksite platform, a recognizable yellow municipal asphalt roller with cylindrical steel drums and a small road repair crew wearing bright high-visibility lime vests and hard hats, repairing asphalt inside an orderly perimeter of orange traffic cones. Balanced isometric camera, orthographic feel, carefully crafted tactile miniature materials, physically based 3D studio rendering, crisp directional lighting, refined soft shadows, ambient occlusion, subtle amber glow, detailed asphalt texture, professionally art-directed hierarchy, ample dark negative space around forms. No typography whatsoever.",
+    "size": "1672x941",
+    "status": "completed",
+    "type": "image_generation_call"
+  },
+  "revised_prompt": "Generate a 16:9 landscape image, a premium tactile 3D isometric civic-engineering triage and dispatch visualization against a seamless dark charcoal-slate studio backdrop, exact base color #161A17. Absolutely no text, letters, words, numerals, logos, symbols resembling writing, labels, or watermarks anywhere. Composition: left third contains three separate floating, thick extruded asphalt road cross-section tiles arranged vertically at ascending heights, each exposing realistic aggregate and earth strata along its cut sides. Top tile: severe collapsed road edge, fractured asphalt and displaced chunks, a luminous red priority beacon. Middle tile: arterial road with a prominent pothole and luminous orange-amber beacon. Bottom tile: minor thin surface crack with a green-amber priority beacon. Maintain clear separation between the three tiles. Center third: clean elegantly glowing amber optical routing lines extend from all three tiles, converge into a faceted geometric hexagonal prism routing node, and flow toward the right. Right third: one large road-repair worksite platform, a recognizable yellow municipal asphalt roller with cylindrical steel drums and a small road repair crew wearing bright high-visibility lime vests and hard hats, repairing asphalt inside an orderly perimeter of orange traffic cones. Balanced isometric camera, orthographic feel, carefully crafted tactile miniature materials, physically based 3D studio rendering, crisp directional lighting, refined soft shadows, ambient occlusion, subtle amber glow, detailed asphalt texture, professionally art-directed hierarchy, ample dark negative space around forms. No typography whatsoever.",
+  "schema_version": 1,
+  "status": "completed"
+}

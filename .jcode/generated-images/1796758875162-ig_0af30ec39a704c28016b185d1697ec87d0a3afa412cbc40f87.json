@@ -1,0 +1,23 @@
+{
+  "byte_count": 3159741,
+  "created_at_unix_ms": 1796758875162,
+  "id": "ig_0af30ec39a704c28016b185d1697ec87d0a3afa412cbc40f87",
+  "image_path": "D:\\Collage Work\\Road system\\.jcode\\generated-images\\1796758875162-ig_0af30ec39a704c28016b185d1697ec87d0a3afa412cbc40f87.png",
+  "native_tool": "image_generation",
+  "output_format": "png",
+  "provider": "openai",
+  "response_item": {
+    "action": "generate",
+    "background": "opaque",
+    "id": "ig_0af30ec39a704c28016b185d1697ec87d0a3afa412cbc40f87",
+    "output_format": "png",
+    "quality": "medium",
+    "revised_prompt": "Generate a 16:9 widescreen split-diptych architectural civic-engineering illustration of road damage verification in Islamabad, Pakistan, at golden hour. Editorial semi-realistic 3D rendering, polished civic infrastructure visualization, cinematic warm sunlight, carefully composed and realistic materials. LEFT HALF: low-angle close view of a damaged asphalt pothole after rain, irregular broken asphalt edges, shallow reflective rainwater and damp road texture, framed by four clean floating amber camera-viewfinder corner brackets, no other camera UI. CENTER: a crisp diagonal high-visibility lime-gold seam running down the center divides the before and after, visually connecting the very same boulevard road and perspective across both halves. RIGHT HALF: direct transition into freshly compacted smooth rich black asphalt, a road maintenance supervisor wearing a reflective lime safety vest and neutral work clothes holds a rugged tablet, standing beside a glowing green completion map pin with an abstract plain center and absolutely no text or symbols inside. Lush Islamabad boulevard trees in the background, elegant distant Margalla Hills suggestion, warm golden-hour sky, realistic shadows, refined architectural rendering with subtle illustrative dimensionality. Make the before/after distinction immediately clear while retaining a unified scene. Absolutely zero text, letters, words, numerals, logos, branding, signatures, or watermarks anywhere, including vest, tablet, road, and background. Tablet screen contains only subtle abstract color shapes with no lettering. Wide 16:9 composition.",
+    "size": "1672x941",
+    "status": "completed",
+    "type": "image_generation_call"
+  },
+  "revised_prompt": "Generate a 16:9 widescreen split-diptych architectural civic-engineering illustration of road damage verification in Islamabad, Pakistan, at golden hour. Editorial semi-realistic 3D rendering, polished civic infrastructure visualization, cinematic warm sunlight, carefully composed and realistic materials. LEFT HALF: low-angle close view of a damaged asphalt pothole after rain, irregular broken asphalt edges, shallow reflective rainwater and damp road texture, framed by four clean floating amber camera-viewfinder corner brackets, no other camera UI. CENTER: a crisp diagonal high-visibility lime-gold seam running down the center divides the before and after, visually connecting the very same boulevard road and perspective across both halves. RIGHT HALF: direct transition into freshly compacted smooth rich black asphalt, a road maintenance supervisor wearing a reflective lime safety vest and neutral work clothes holds a rugged tablet, standing beside a glowing green completion map pin with an abstract plain center and absolutely no text or symbols inside. Lush Islamabad boulevard trees in the background, elegant distant Margalla Hills suggestion, warm golden-hour sky, realistic shadows, refined architectural rendering with subtle illustrative dimensionality. Make the before/after distinction immediately clear while retaining a unified scene. Absolutely zero text, letters, words, numerals, logos, branding, signatures, or watermarks anywhere, including vest, tablet, road, and background. Tablet screen contains only subtle abstract color shapes with no lettering. Wide 16:9 composition.",
+  "schema_version": 1,
+  "status": "completed"
+}

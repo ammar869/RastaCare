@@ -1,0 +1,23 @@
+{
+  "byte_count": 1626426,
+  "created_at_unix_ms": 1796783270382,
+  "id": "ig_055d970aaad6d06e016b18bc6ae2bc87d098b0ee937acfbedf",
+  "image_path": "D:\\Collage Work\\Road system\\.jcode\\generated-images\\1796783270382-ig_055d970aaad6d06e016b18bc6ae2bc87d098b0ee937acfbedf.png",
+  "native_tool": "image_generation",
+  "output_format": "png",
+  "provider": "openai",
+  "response_item": {
+    "action": "generate",
+    "background": "opaque",
+    "id": "ig_055d970aaad6d06e016b18bc6ae2bc87d098b0ee937acfbedf",
+    "output_format": "png",
+    "quality": "low",
+    "revised_prompt": "Generate a 16:9 widescreen image. Clean bright 3D isometric editorial illustration on a soft warm ivory background (#F8F7F4) showing a sleek translucent scoring prism sorting glowing road-hazard map pins into four ascending frosted-glass priority tiers in emerald green, sky blue, hazard amber, and alert crimson. Soft daylight studio shadows, crisp Apple-keynote aesthetic. Elegant spacious composition, premium translucent materials, subtle refraction, luminous map pins, visually clear ascending tiers. No text, no numbers, no letters.",
+    "size": "1672x941",
+    "status": "completed",
+    "type": "image_generation_call"
+  },
+  "revised_prompt": "Generate a 16:9 widescreen image. Clean bright 3D isometric editorial illustration on a soft warm ivory background (#F8F7F4) showing a sleek translucent scoring prism sorting glowing road-hazard map pins into four ascending frosted-glass priority tiers in emerald green, sky blue, hazard amber, and alert crimson. Soft daylight studio shadows, crisp Apple-keynote aesthetic. Elegant spacious composition, premium translucent materials, subtle refraction, luminous map pins, visually clear ascending tiers. No text, no numbers, no letters.",
+  "schema_version": 1,
+  "status": "completed"
+}

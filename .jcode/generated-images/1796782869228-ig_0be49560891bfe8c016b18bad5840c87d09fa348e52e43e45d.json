@@ -1,0 +1,23 @@
+{
+  "byte_count": 3294599,
+  "created_at_unix_ms": 1796782869228,
+  "id": "ig_0be49560891bfe8c016b18bad5840c87d09fa348e52e43e45d",
+  "image_path": "D:\\Collage Work\\Road system\\.jcode\\generated-images\\1796782869228-ig_0be49560891bfe8c016b18bad5840c87d09fa348e52e43e45d.png",
+  "native_tool": "image_generation",
+  "output_format": "png",
+  "provider": "openai",
+  "response_item": {
+    "action": "generate",
+    "background": "opaque",
+    "id": "ig_0be49560891bfe8c016b18bad5840c87d09fa348e52e43e45d",
+    "output_format": "png",
+    "quality": "medium",
+    "revised_prompt": "Generate a 16:9 widescreen image. Bright daylight editorial 3D isometric illustration of a sunlit Islamabad tree-lined boulevard with the Margalla Hills softly visible in the background. On the left side of the road is a weathered asphalt pothole marked by a sleek floating hazard-amber map pin; smoothly transitioning on the right side to freshly paved dark asphalt with a small municipal repair cone and a floating emerald-green completion badge. Warm ivory sky and soft studio daylight lighting, clean architectural illustration style, no text, no letters. Save the resulting image to presentation/assets/problem_islamabad.png if supported.",
+    "size": "1672x941",
+    "status": "completed",
+    "type": "image_generation_call"
+  },
+  "revised_prompt": "Generate a 16:9 widescreen image. Bright daylight editorial 3D isometric illustration of a sunlit Islamabad tree-lined boulevard with the Margalla Hills softly visible in the background. On the left side of the road is a weathered asphalt pothole marked by a sleek floating hazard-amber map pin; smoothly transitioning on the right side to freshly paved dark asphalt with a small municipal repair cone and a floating emerald-green completion badge. Warm ivory sky and soft studio daylight lighting, clean architectural illustration style, no text, no letters. Save the resulting image to presentation/assets/problem_islamabad.png if supported.",
+  "schema_version": 1,
+  "status": "completed"
+}

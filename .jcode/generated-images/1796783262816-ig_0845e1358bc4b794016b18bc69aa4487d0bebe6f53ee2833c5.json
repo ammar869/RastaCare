@@ -1,0 +1,23 @@
+{
+  "byte_count": 1184064,
+  "created_at_unix_ms": 1796783262816,
+  "id": "ig_0845e1358bc4b794016b18bc69aa4487d0bebe6f53ee2833c5",
+  "image_path": "D:\\Collage Work\\Road system\\.jcode\\generated-images\\1796783262816-ig_0845e1358bc4b794016b18bc69aa4487d0bebe6f53ee2833c5.png",
+  "native_tool": "image_generation",
+  "output_format": "png",
+  "provider": "openai",
+  "response_item": {
+    "action": "generate",
+    "background": "opaque",
+    "id": "ig_0845e1358bc4b794016b18bc69aa4487d0bebe6f53ee2833c5",
+    "output_format": "png",
+    "quality": "low",
+    "revised_prompt": "Generate a 16:9 widescreen presentation slide backdrop. Minimalist bright background in soft warm pearl-white and pale alabaster (#F8F7F4). Ultra-delicate geometric city-street grid lines in pale warm gray, confined to the bottom-right corner and fading softly into the background. Subtle sunlit amber-gold ambient glow at the right edge. Completely clean, bright, uncluttered negative space across the left and center for typography. Modern Swiss editorial aesthetic, restrained, elegant, airy. No text, no letters, no icons, no logos, no watermark. Wide landscape 16:9 composition.",
+    "size": "1672x941",
+    "status": "completed",
+    "type": "image_generation_call"
+  },
+  "revised_prompt": "Generate a 16:9 widescreen presentation slide backdrop. Minimalist bright background in soft warm pearl-white and pale alabaster (#F8F7F4). Ultra-delicate geometric city-street grid lines in pale warm gray, confined to the bottom-right corner and fading softly into the background. Subtle sunlit amber-gold ambient glow at the right edge. Completely clean, bright, uncluttered negative space across the left and center for typography. Modern Swiss editorial aesthetic, restrained, elegant, airy. No text, no letters, no icons, no logos, no watermark. Wide landscape 16:9 composition.",
+  "schema_version": 1,
+  "status": "completed"
+}

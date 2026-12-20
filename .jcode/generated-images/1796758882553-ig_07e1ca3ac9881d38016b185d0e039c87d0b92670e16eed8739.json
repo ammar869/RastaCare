@@ -1,0 +1,23 @@
+{
+  "byte_count": 2940228,
+  "created_at_unix_ms": 1796758882553,
+  "id": "ig_07e1ca3ac9881d38016b185d0e039c87d0b92670e16eed8739",
+  "image_path": "D:\\Collage Work\\Road system\\.jcode\\generated-images\\1796758882553-ig_07e1ca3ac9881d38016b185d0e039c87d0b92670e16eed8739.png",
+  "native_tool": "image_generation",
+  "output_format": "png",
+  "provider": "openai",
+  "response_item": {
+    "action": "generate",
+    "background": "opaque",
+    "id": "ig_07e1ca3ac9881d38016b185d0e039c87d0b92670e16eed8739",
+    "output_format": "png",
+    "quality": "medium",
+    "revised_prompt": "Generate a 16:9 wide editorial tactile 3D architectural visualization: an isometric architectural and GIS diorama of a recognizable Islamabad planned-sector road intersection, backed by lush green Margalla foothills. Deep slate seamless background, beautifully composed miniature city street slab with refined realistic materials, subtle ambient occlusion, cinematic soft studio lighting. Dark charcoal asphalt roads precisely colored #1E2420 with crisp amber lane markings #F2B705, clean sidewalks and restrained Islamabad greenery. A clearly visible foreground road pothole is surrounded by a luminous circular spatial proximity scan ring representing a 25-meter radius, with no label or number. Reveal the layers beneath the street slab as semi-transparent stacked underground spatial GIS coordinate grid planes, glowing subtle teal grid lines and translucent glass-like geospatial layers. Four sculptural dimensional floating 3D map severity pins, one red, one orange, one amber, one green, distributed elegantly above road locations. Pins have simple blank centers without symbols. Strong isometric perspective, sophisticated architectural model craft, tactile terrain and clean geometry, sharp intersection detail, green hills forming the upper backdrop. Absolutely zero text, letters, words, numerals, typography, road labels, logos, signatures or watermarks anywhere in the image. Image only.",
+    "size": "1672x941",
+    "status": "completed",
+    "type": "image_generation_call"
+  },
+  "revised_prompt": "Generate a 16:9 wide editorial tactile 3D architectural visualization: an isometric architectural and GIS diorama of a recognizable Islamabad planned-sector road intersection, backed by lush green Margalla foothills. Deep slate seamless background, beautifully composed miniature city street slab with refined realistic materials, subtle ambient occlusion, cinematic soft studio lighting. Dark charcoal asphalt roads precisely colored #1E2420 with crisp amber lane markings #F2B705, clean sidewalks and restrained Islamabad greenery. A clearly visible foreground road pothole is surrounded by a luminous circular spatial proximity scan ring representing a 25-meter radius, with no label or number. Reveal the layers beneath the street slab as semi-transparent stacked underground spatial GIS coordinate grid planes, glowing subtle teal grid lines and translucent glass-like geospatial layers. Four sculptural dimensional floating 3D map severity pins, one red, one orange, one amber, one green, distributed elegantly above road locations. Pins have simple blank centers without symbols. Strong isometric perspective, sophisticated architectural model craft, tactile terrain and clean geometry, sharp intersection detail, green hills forming the upper backdrop. Absolutely zero text, letters, words, numerals, typography, road labels, logos, signatures or watermarks anywhere in the image. Image only.",
+  "schema_version": 1,
+  "status": "completed"
+}

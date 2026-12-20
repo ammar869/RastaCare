@@ -1,0 +1,23 @@
+{
+  "byte_count": 1468049,
+  "created_at_unix_ms": 1796782860404,
+  "id": "ig_071a216d6c9a424f016b18bad5562487d0b9b12a367d190228",
+  "image_path": "D:\\Collage Work\\Road system\\.jcode\\generated-images\\1796782860404-ig_071a216d6c9a424f016b18bad5562487d0b9b12a367d190228.png",
+  "native_tool": "image_generation",
+  "output_format": "png",
+  "provider": "openai",
+  "response_item": {
+    "action": "generate",
+    "background": "opaque",
+    "id": "ig_071a216d6c9a424f016b18bad5562487d0b9b12a367d190228",
+    "output_format": "png",
+    "quality": "medium",
+    "revised_prompt": "Generate a 16:9 widescreen image. Minimalist luxury presentation slide background in soft warm ivory and alabaster (#F8F7F4), ultra-subtle fine architectural topographic road contour lines in pale warm champagne-gray along the right third, soft warm amber-gold ambient light glow in the top right corner, completely clean uncluttered bright ivory space across the left and center for slide text, modern Swiss civic editorial aesthetic, no text, no icons, no clutter. Save output directly to presentation/assets/backdrop_daylight.png if file output is supported.",
+    "size": "1672x941",
+    "status": "completed",
+    "type": "image_generation_call"
+  },
+  "revised_prompt": "Generate a 16:9 widescreen image. Minimalist luxury presentation slide background in soft warm ivory and alabaster (#F8F7F4), ultra-subtle fine architectural topographic road contour lines in pale warm champagne-gray along the right third, soft warm amber-gold ambient light glow in the top right corner, completely clean uncluttered bright ivory space across the left and center for slide text, modern Swiss civic editorial aesthetic, no text, no icons, no clutter. Save output directly to presentation/assets/backdrop_daylight.png if file output is supported.",
+  "schema_version": 1,
+  "status": "completed"
+}

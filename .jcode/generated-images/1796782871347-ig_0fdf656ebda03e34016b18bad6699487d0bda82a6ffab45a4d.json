@@ -1,0 +1,23 @@
+{
+  "byte_count": 1779575,
+  "created_at_unix_ms": 1796782871347,
+  "id": "ig_0fdf656ebda03e34016b18bad6699487d0bda82a6ffab45a4d",
+  "image_path": "D:\\Collage Work\\Road system\\.jcode\\generated-images\\1796782871347-ig_0fdf656ebda03e34016b18bad6699487d0bda82a6ffab45a4d.png",
+  "native_tool": "image_generation",
+  "output_format": "png",
+  "provider": "openai",
+  "response_item": {
+    "action": "generate",
+    "background": "opaque",
+    "id": "ig_0fdf656ebda03e34016b18bad6699487d0bda82a6ffab45a4d",
+    "output_format": "png",
+    "quality": "medium",
+    "revised_prompt": "Generate a 16:9 widescreen image. Bright daylight studio product shot of two sleek modern frameless smartphones floating slightly angled above a soft warm ivory surface (#F8F7F4) with gentle natural shadows. The left phone displays a clean bright light-mode street map with colorful circular amber, red, and emerald road-pin markers and a bottom floating pill navigation bar. The right phone displays a clean modern mobile card interface with a sunlit road photo thumbnail, a severity indicator bar in amber, and a charcoal rounded CTA button. Ultra-clean UI design aesthetic, no legible text, no watermarks. Save the generated image directly to presentation/assets/mobile_showcase.png if file output is supported.",
+    "size": "1672x941",
+    "status": "completed",
+    "type": "image_generation_call"
+  },
+  "revised_prompt": "Generate a 16:9 widescreen image. Bright daylight studio product shot of two sleek modern frameless smartphones floating slightly angled above a soft warm ivory surface (#F8F7F4) with gentle natural shadows. The left phone displays a clean bright light-mode street map with colorful circular amber, red, and emerald road-pin markers and a bottom floating pill navigation bar. The right phone displays a clean modern mobile card interface with a sunlit road photo thumbnail, a severity indicator bar in amber, and a charcoal rounded CTA button. Ultra-clean UI design aesthetic, no legible text, no watermarks. Save the generated image directly to presentation/assets/mobile_showcase.png if file output is supported.",
+  "schema_version": 1,
+  "status": "completed"
+}

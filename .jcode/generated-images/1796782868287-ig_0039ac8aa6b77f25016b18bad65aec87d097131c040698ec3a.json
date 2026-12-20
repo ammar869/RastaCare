@@ -1,0 +1,23 @@
+{
+  "byte_count": 1814170,
+  "created_at_unix_ms": 1796782868287,
+  "id": "ig_0039ac8aa6b77f25016b18bad65aec87d097131c040698ec3a",
+  "image_path": "D:\\Collage Work\\Road system\\.jcode\\generated-images\\1796782868287-ig_0039ac8aa6b77f25016b18bad65aec87d097131c040698ec3a.png",
+  "native_tool": "image_generation",
+  "output_format": "png",
+  "provider": "openai",
+  "response_item": {
+    "action": "generate",
+    "background": "opaque",
+    "id": "ig_0039ac8aa6b77f25016b18bad65aec87d097131c040698ec3a",
+    "output_format": "png",
+    "quality": "low",
+    "revised_prompt": "Generate a 16:9 widescreen image. Clean bright 3D isometric technical architecture illustration on a soft warm ivory background (#F8F7F4). Shows three floating frosted-glass architectural layers connected by glowing amber-gold data beams: a sleek smartphone emitting a map pin at top left, a translucent API engine cube in the center, and a detailed PostGIS topographic city-sector map grid with green, amber, and crimson priority pins at bottom right. Soft daylight studio lighting, crisp minimal Apple-keynote aesthetic, no text, no labels. Save output directly to presentation/assets/architecture_gis.png if file output is supported.",
+    "size": "1672x941",
+    "status": "completed",
+    "type": "image_generation_call"
+  },
+  "revised_prompt": "Generate a 16:9 widescreen image. Clean bright 3D isometric technical architecture illustration on a soft warm ivory background (#F8F7F4). Shows three floating frosted-glass architectural layers connected by glowing amber-gold data beams: a sleek smartphone emitting a map pin at top left, a translucent API engine cube in the center, and a detailed PostGIS topographic city-sector map grid with green, amber, and crimson priority pins at bottom right. Soft daylight studio lighting, crisp minimal Apple-keynote aesthetic, no text, no labels. Save output directly to presentation/assets/architecture_gis.png if file output is supported.",
+  "schema_version": 1,
+  "status": "completed"
+}

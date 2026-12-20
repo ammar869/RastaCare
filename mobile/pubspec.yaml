@@ -1,0 +1,24 @@
+name: rdrps_mobile
+description: Road Damage Reporting and Repair Prioritization System frontend.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  maplibre_gl: ^0.28.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/rdrps_hero.png
+    - assets/branding/rdrps_logo.png

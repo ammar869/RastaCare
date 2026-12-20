@@ -1,0 +1,23 @@
+{
+  "byte_count": 3000199,
+  "created_at_unix_ms": 1796783283655,
+  "id": "ig_0d30dc823462ee05016b18bc6c512887d0b8a97eaa97977163",
+  "image_path": "D:\\Collage Work\\Road system\\.jcode\\generated-images\\1796783283655-ig_0d30dc823462ee05016b18bc6c512887d0b8a97eaa97977163.png",
+  "native_tool": "image_generation",
+  "output_format": "png",
+  "provider": "openai",
+  "response_item": {
+    "action": "generate",
+    "background": "opaque",
+    "id": "ig_0d30dc823462ee05016b18bc6c512887d0b8a97eaa97977163",
+    "output_format": "png",
+    "quality": "medium",
+    "revised_prompt": "Create a 16:9 widescreen image. Bright sunlit 3D isometric editorial illustration of a modern smart-city road network with freshly paved dark asphalt avenues, green trees, clean intersections, a small repair crew truck finishing a road patch, and subtle floating emerald checkmark badges above smooth roads. Warm ivory sky and soft daylight studio lighting, clean architectural illustration style, no text, no letters. Polished, spacious architectural composition with tactile miniature city details and soft shadows. Landscape aspect ratio 16:9.",
+    "size": "1672x941",
+    "status": "completed",
+    "type": "image_generation_call"
+  },
+  "revised_prompt": "Create a 16:9 widescreen image. Bright sunlit 3D isometric editorial illustration of a modern smart-city road network with freshly paved dark asphalt avenues, green trees, clean intersections, a small repair crew truck finishing a road patch, and subtle floating emerald checkmark badges above smooth roads. Warm ivory sky and soft daylight studio lighting, clean architectural illustration style, no text, no letters. Polished, spacious architectural composition with tactile miniature city details and soft shadows. Landscape aspect ratio 16:9.",
+  "schema_version": 1,
+  "status": "completed"
+}

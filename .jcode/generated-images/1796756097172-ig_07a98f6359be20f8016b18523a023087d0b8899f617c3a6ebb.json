@@ -1,0 +1,23 @@
+{
+  "byte_count": 2247483,
+  "created_at_unix_ms": 1796756097172,
+  "id": "ig_07a98f6359be20f8016b18523a023087d0b8899f617c3a6ebb",
+  "image_path": "d:\\Collage Work\\Road system\\.jcode\\generated-images\\1796756097172-ig_07a98f6359be20f8016b18523a023087d0b8899f617c3a6ebb.png",
+  "native_tool": "image_generation",
+  "output_format": "png",
+  "provider": "openai",
+  "response_item": {
+    "action": "generate",
+    "background": "transparent",
+    "id": "ig_07a98f6359be20f8016b18523a023087d0b8899f617c3a6ebb",
+    "output_format": "png",
+    "quality": "medium",
+    "revised_prompt": "Generate one polished 1:1 square app icon brand mark for RDRPS, Road Damage Reporting and Repair Prioritization System. Zero text or letters anywhere. Full composition: a sleek modern dark charcoal-slate (#1E2420) rounded-square app icon centered on a clean flat warm-stone backdrop (#EAE7DD), with narrow even margins. Within the rounded square show a strongly readable perspective asphalt road widening toward the foreground. At the foreground is a striking jagged pothole crack with tactile recessed edges, transitioning upward into pristine smooth pavement, with precise amber-gold (#F2B705) dashed lane markings. Hovering over the crack is a bold hazard-amber map-location pin with a crisp dark warning triangle and exclamation symbol inside it, framed by clean camera-viewfinder corner brackets. Upper right within the icon: three ascending priority bars, left short green #2E7D32, middle medium amber #F2B705, right tall red #D94336. The road, map pin, warning symbol, viewfinder brackets, and priority bars must be visually distinct and legible at app-icon scale. Bold unmistakable silhouette, strong controlled contrast, ultra-clean premium vector meets restrained 3D tactile finish, subtle bevels and soft ambient shadows, precise geometry, no busy details, no photographic texture, no extra symbols, no lettering, no watermark. Deliver highest quality square image.",
+    "size": "1254x1254",
+    "status": "completed",
+    "type": "image_generation_call"
+  },
+  "revised_prompt": "Generate one polished 1:1 square app icon brand mark for RDRPS, Road Damage Reporting and Repair Prioritization System. Zero text or letters anywhere. Full composition: a sleek modern dark charcoal-slate (#1E2420) rounded-square app icon centered on a clean flat warm-stone backdrop (#EAE7DD), with narrow even margins. Within the rounded square show a strongly readable perspective asphalt road widening toward the foreground. At the foreground is a striking jagged pothole crack with tactile recessed edges, transitioning upward into pristine smooth pavement, with precise amber-gold (#F2B705) dashed lane markings. Hovering over the crack is a bold hazard-amber map-location pin with a crisp dark warning triangle and exclamation symbol inside it, framed by clean camera-viewfinder corner brackets. Upper right within the icon: three ascending priority bars, left short green #2E7D32, middle medium amber #F2B705, right tall red #D94336. The road, map pin, warning symbol, viewfinder brackets, and priority bars must be visually distinct and legible at app-icon scale. Bold unmistakable silhouette, strong controlled contrast, ultra-clean premium vector meets restrained 3D tactile finish, subtle bevels and soft ambient shadows, precise geometry, no busy details, no photographic texture, no extra symbols, no lettering, no watermark. Deliver highest quality square image.",
+  "schema_version": 1,
+  "status": "completed"
+}
