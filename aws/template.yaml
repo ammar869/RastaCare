@@ -1,0 +1,136 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: RaastaCare - Low-cost ($0 Free Tier) AWS Deployment (Lambda + HTTP API + Private S3)
+
+Parameters:
+  EnvironmentName:
+    Type: String
+    Default: prod
+  CorsOrigin:
+    Type: String
+    Default: '*'
+    Description: Allowed CORS origin for API Gateway and S3 (set to your CloudFront/Amplify URL in production)
+  DatabaseUrl:
+    Type: String
+    NoEcho: true
+  SupabaseUrl:
+    Type: String
+  SupabaseAnonKey:
+    Type: String
+    NoEcho: true
+  SupabaseServiceRoleKey:
+    Type: String
+    NoEcho: true
+  SupabaseJwtSecret:
+    Type: String
+    NoEcho: true
+
+Globals:
+  Function:
+    Timeout: 15
+    MemorySize: 256
+    Runtime: nodejs22.x
+    Architectures:
+      - arm64
+
+Resources:
+  # 1. Private S3 Bucket for Road Damage Images (never publicly accessible)
+  RoadMediaBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      CorsConfiguration:
+        CorsRules:
+          - AllowedHeaders: ['*']
+            AllowedMethods: [PUT, GET, HEAD]
+            AllowedOrigins: [!Ref CorsOrigin]
+            MaxAge: 3600
+
+  # 2. CloudWatch Log Group (7-day retention to stay within Free Tier)
+  ApiLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub '/aws/lambda/raastacare-api-${EnvironmentName}'
+      RetentionInDays: 7
+
+  # 3. HTTP API Gateway (cheaper & faster than REST API; 1M free requests/mo for 12 months)
+  RaastaCareHttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      CorsConfiguration:
+        AllowOrigins:
+          - !Ref CorsOrigin
+        AllowMethods:
+          - GET
+          - POST
+          - PATCH
+          - PUT
+          - DELETE
+          - OPTIONS
+        AllowHeaders:
+          - Authorization
+          - Content-Type
+
+  # 4. TypeScript Backend Lambda Function
+  RaastaCareApiFunction:
+    Type: AWS::Serverless::Function
+    DependsOn: ApiLogGroup
+    Properties:
+      FunctionName: !Sub 'raastacare-api-${EnvironmentName}'
+      CodeUri: ../backend/
+      Handler: dist/lambda.handler
+      Environment:
+        Variables:
+          NODE_ENV: production
+          LOG_LEVEL: info
+          CORS_ORIGIN: !Ref CorsOrigin
+          DATABASE_URL: !Ref DatabaseUrl
+          SUPABASE_URL: !Ref SupabaseUrl
+          SUPABASE_ANON_KEY: !Ref SupabaseAnonKey
+          SUPABASE_SERVICE_ROLE_KEY: !Ref SupabaseServiceRoleKey
+          SUPABASE_JWT_SECRET: !Ref SupabaseJwtSecret
+          S3_BUCKET_NAME: !Ref RoadMediaBucket
+          SIGNED_URL_EXPIRES_IN: '3600'
+          DUPLICATE_RADIUS_METERS: '25'
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - s3:PutObject
+                - s3:GetObject
+              Resource: !Sub '${RoadMediaBucket.Arn}/*'
+      Events:
+        ApiProxy:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref RaastaCareHttpApi
+            Path: /{proxy+}
+            Method: ANY
+
+  # 5. AWS Budgets Zero-Spend Alert ($1 threshold)
+  ZeroSpendBudget:
+    Type: AWS::Budgets::Budget
+    Properties:
+      Budget:
+        BudgetName: !Sub 'raastacare-zero-spend-${EnvironmentName}'
+        BudgetLimit:
+          Amount: 1
+          Unit: USD
+        TimeUnit: MONTHLY
+        BudgetType: COST
+
+Outputs:
+  ApiEndpoint:
+    Description: API Gateway HTTP API Base URL (append /api/v1 for Flutter API_BASE_URL)
+    Value: !Sub 'https://${RaastaCareHttpApi}.execute-api.${AWS::Region}.amazonaws.com'
+  MediaBucketName:
+    Description: Private S3 Bucket for road damage images
+    Value: !Ref RoadMediaBucket

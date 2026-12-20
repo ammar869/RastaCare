@@ -18,6 +18,8 @@ const envSchema = z.object({
   SUPABASE_JWT_SECRET: z.string().optional(),
 
   SUPABASE_STORAGE_BUCKET: z.string().min(1).default('road-media'),
+  S3_BUCKET_NAME: z.string().min(1).optional(),
+  AWS_REGION: z.string().min(1).default('ap-south-1'),
   SIGNED_URL_EXPIRES_IN: z.coerce.number().int().positive().default(3600),
   DUPLICATE_RADIUS_METERS: z.coerce.number().positive().default(25),
 });
