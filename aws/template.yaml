@@ -127,6 +127,78 @@ Resources:
         TimeUnit: MONTHLY
         BudgetType: COST
 
+  # 6. Private S3 Bucket for Flutter Web Hosting
+  WebHostingBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+
+  # 7. CloudFront Origin Access Control (OAC)
+  WebHostingOAC:
+    Type: AWS::CloudFront::OriginAccessControl
+    Properties:
+      OriginAccessControlConfig:
+        Name: !Sub 'raastacare-web-oac-${EnvironmentName}'
+        OriginAccessControlOriginType: s3
+        SigningBehavior: always
+        SigningProtocol: sigv4
+
+  # 8. CloudFront Distribution (HTTPS + SPA Fallback)
+  WebHostingDistribution:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        DefaultRootObject: index.html
+        PriceClass: PriceClass_100
+        Origins:
+          - Id: S3WebOrigin
+            DomainName: !GetAtt WebHostingBucket.RegionalDomainName
+            OriginAccessControlId: !GetAtt WebHostingOAC.Id
+            S3OriginConfig:
+              OriginAccessIdentity: ''
+        DefaultCacheBehavior:
+          TargetOriginId: S3WebOrigin
+          ViewerProtocolPolicy: redirect-to-https
+          AllowedMethods: [GET, HEAD, OPTIONS]
+          CachedMethods: [GET, HEAD]
+          Compress: true
+          ForwardedValues:
+            QueryString: false
+        CustomErrorResponses:
+          - ErrorCode: 403
+            ResponseCode: 200
+            ResponsePagePath: /index.html
+          - ErrorCode: 404
+            ResponseCode: 200
+            ResponsePagePath: /index.html
+
+  # 9. Restricted Bucket Policy allowing only CloudFront OAC to read objects
+  WebHostingBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref WebHostingBucket
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Sid: AllowCloudFrontServicePrincipalReadOnly
+            Effect: Allow
+            Principal:
+              Service: cloudfront.amazonaws.com
+            Action: s3:GetObject
+            Resource: !Sub '${WebHostingBucket.Arn}/*'
+            Condition:
+              StringEquals:
+                AWS:SourceArn: !Sub 'arn:aws:cloudfront::${AWS::AccountId}:distribution/${WebHostingDistribution}'
+
 Outputs:
   ApiEndpoint:
     Description: API Gateway HTTP API Base URL (append /api/v1 for Flutter API_BASE_URL)
@@ -134,3 +206,9 @@ Outputs:
   MediaBucketName:
     Description: Private S3 Bucket for road damage images
     Value: !Ref RoadMediaBucket
+  WebBucketName:
+    Description: Private S3 Bucket for Flutter Web static files
+    Value: !Ref WebHostingBucket
+  WebDistributionUrl:
+    Description: Public HTTPS CloudFront URL for Flutter Web
+    Value: !Sub 'https://${WebHostingDistribution.DomainName}'
